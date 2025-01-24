@@ -8,3 +8,11 @@
 
 ### Deliverable 4
 This lab is mostly review of what we did last week, not much to record for notes.
+
+# Lab 2-2: EC2 Web Server
+### Deliverable 1
+![image](https://github.com/user-attachments/assets/526af483-cdae-4a26-8369-54f51da38908)
+### Deliverable 2
+![image](https://github.com/user-attachments/assets/2a8c789e-40e9-4f17-8ba0-5ec97ca83cc1)
+(Same as deliverable 1 I already made the custom web page)
+
