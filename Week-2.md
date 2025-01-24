@@ -34,5 +34,6 @@ PasswordAuthentication = yes
 ![image](https://github.com/user-attachments/assets/8044daf3-e91d-4c12-b32c-7b279b783041)
 
 ### Deliverable 2
+![image](https://github.com/user-attachments/assets/bdc40d55-dfc6-4585-ac1b-c5186bac7151)
 
 ### Deliverable 3
