@@ -15,4 +15,16 @@ This lab is mostly review of what we did last week, not much to record for notes
 ### Deliverable 2
 ![image](https://github.com/user-attachments/assets/2a8c789e-40e9-4f17-8ba0-5ec97ca83cc1)
 (Same as deliverable 1 I already made the custom web page)
+### Deliverable 3
+![image](https://github.com/user-attachments/assets/88eaa2b4-5e59-40d0-879c-e48c7df68add)
+### Deliverable 4
+![image](https://github.com/user-attachments/assets/a21edba5-b8ce-47f2-b0e1-ff0b68793c87)
 
+### Deliverable 5
+Installing and configuring Apache was pretty simple. I have done it many times and will not add notes here. 
+
+**How to allow PasswordAuthentication**
+```
+sudo nano /etc/ssh/sshd_config
+PasswordAuthentication = yes
+```
