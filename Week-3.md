@@ -8,5 +8,31 @@
 ### Deliverable 3
 ![image](https://github.com/user-attachments/assets/505ea3b9-11db-436d-9297-2b4bf2e9a4d6)
 
+### Deliverable 4
+![image](https://github.com/user-attachments/assets/634649c6-c658-4b84-bb58-694316cc1489)
+
+### Tech journal
+```
+# Configuring credentials and config
+# Credentials
+[default]
+aws_access_key_id = <id>
+aws_secret_access_key = <key>
+aws_session_token = <token>
+
+# config 
+[default]
+region = us-east-1
+
+# retrieving info on instances  
+aws ec2 describe-instances
+
+# Spinning up an instance
+aws ec2 run-instances --image-id ami-0c614dee691cbbf37 --count 1 --instance-type t2.micro --key-name <key pair file> --security-groups <security group> --region us-east-1
+
+# Connecting to instances
+ssh -i <ssh key pair> ec2-user@<public domain name>
+```
+
 
  
