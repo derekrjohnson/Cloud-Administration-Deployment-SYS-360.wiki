@@ -32,6 +32,9 @@ aws ec2 run-instances --image-id ami-0c614dee691cbbf37 --count 1 --instance-type
 
 # Connecting to instances
 ssh -i <ssh key pair> ec2-user@<public domain name>
+
+# Terminate instance
+aws ec2 terminate-instances --instance-ids <instance id>
 ```
 
 
