@@ -37,5 +37,11 @@ ssh -i <ssh key pair> ec2-user@<public domain name>
 aws ec2 terminate-instances --instance-ids <instance id>
 ```
 
+# Lab 3-2 - AWS EC2 with CLI - Lab 2
+### Deliverable 1
+![image](https://github.com/user-attachments/assets/b7de64d8-2a28-4a5f-8f0d-0be8668d8df0)
+
+### Deliverable 2
+
 
  
