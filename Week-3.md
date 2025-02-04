@@ -51,6 +51,9 @@ aws ec2 terminate-instances --instance-ids <instance id>
 **Public IP and Instance ID Windows**
 ![image](https://github.com/user-attachments/assets/e175ad2d-02fe-4057-afbb-5e25574cec95)
 
+### Deliverable 3
+![image](https://github.com/user-attachments/assets/0802fda5-dd5e-491b-8c8a-08d5930352a8)
+
 **Commands**
 ```
 # Instance ID
