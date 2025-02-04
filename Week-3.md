@@ -42,6 +42,25 @@ aws ec2 terminate-instances --instance-ids <instance id>
 ![image](https://github.com/user-attachments/assets/b7de64d8-2a28-4a5f-8f0d-0be8668d8df0)
 
 ### Deliverable 2
+**Instance ID**
+![image](https://github.com/user-attachments/assets/3d92b885-3211-4871-ab7e-ba93ef309bef)
 
+**Public IPs**
+![image](https://github.com/user-attachments/assets/a8b18089-23a0-4511-86c4-6d6354787cd3)
+
+**Public IP and Instance ID Windows**
+![image](https://github.com/user-attachments/assets/e175ad2d-02fe-4057-afbb-5e25574cec95)
+
+**Commands**
+```
+# Instance ID
+aws ec2 describe-instances --query "Reservations[*].Instances[?State.Name=='running'].InstanceId" --output text
+
+# Public IPs
+aws ec2 describe-instances --query "Reservations[*].Instances[?State.Name=='running'].{InstanceId: InstanceId, PublicIpAddress: PublicIpAddress}" --output text
+
+# Public IP and Instance ID of Windows
+aws ec2 describe-instances --query "Reservations[*].Instances[?State.Name=='running' && Platform=='windows'].{InstanceId: InstanceId, PublicIpAddress: PublicIpAddress}" --output text
+```
 
  
