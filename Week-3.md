@@ -54,6 +54,10 @@ aws ec2 terminate-instances --instance-ids <instance id>
 ### Deliverable 3
 ![image](https://github.com/user-attachments/assets/0802fda5-dd5e-491b-8c8a-08d5930352a8)
 
+### Deliverable 4
+![image](https://github.com/user-attachments/assets/c84251a9-6e2e-43f9-acc3-2b808eb3b259)
+
+### Tech journal
 **Commands**
 ```
 # Instance ID
