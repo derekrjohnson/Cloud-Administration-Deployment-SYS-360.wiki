@@ -14,3 +14,10 @@
 
 # Lab 4-2 S3 Server Side Encryption
 
+### Deliverable 1
+![image](https://github.com/user-attachments/assets/4c4ee34d-aba8-4d13-96e1-b04fa9643780)
+
+### Deliverable 2
+![image](https://github.com/user-attachments/assets/a0760000-bd67-4492-bf78-80aa97a87cc6)
+
+
