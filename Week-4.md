@@ -2,3 +2,15 @@
 
 ### Deliverable 1
 ![image](https://github.com/user-attachments/assets/7d126e6f-eb55-4e57-939c-a0f3bd167ea0)
+
+### Deliverable 2
+![image](https://github.com/user-attachments/assets/febdb4f5-0fde-449f-a049-7dd2a956cee9)
+
+### Deliverable 3
+![image](https://github.com/user-attachments/assets/60d82025-aabe-4de1-8f50-41764561c113)
+
+### Deliverable 4
+![image](https://github.com/user-attachments/assets/90c57823-23a5-4dbb-ab72-e08f79c4e3b6)
+
+# Lab 4-2 S3 Server Side Encryption
+
