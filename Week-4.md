@@ -20,4 +20,13 @@
 ### Deliverable 2
 ![image](https://github.com/user-attachments/assets/a0760000-bd67-4492-bf78-80aa97a87cc6)
 
+### Tech Journal
+```
+# Uploading
+aws s3 cp --sse-c --sse-c-key <key> <file> <s3 destination>
+
+# Downloading
+aws s3 cp fileinyourdirectory yourS3name --sse-c --sse-c-key yourkey
+```
+
 
