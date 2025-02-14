@@ -6,5 +6,6 @@
 ### Deliverable 1
 ![image](https://github.com/user-attachments/assets/00fcf2f4-cd3b-486e-81f3-7e4582485a92)
 
-### Deliverable 2
+# Lab 5-3 - Lamp Stack Part 3
+### Deliverable 1
 ![image](https://github.com/user-attachments/assets/60dd206a-50d8-40dd-a103-d7d123046ca9)
