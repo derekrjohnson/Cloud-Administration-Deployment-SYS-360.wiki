@@ -29,4 +29,20 @@ aws s3 cp --sse-c --sse-c-key <key> <file> <s3 destination>
 aws s3 cp fileinyourdirectory yourS3name --sse-c --sse-c-key yourkey
 ```
 
+# Assignment 4-1 Working with EBS
+### Deliverable 1 and 2 (volume created and attached)
+![image](https://github.com/user-attachments/assets/23e2c61a-9375-4dba-8de6-537ef5621184)
+
+### Deliverable 3
+![image](https://github.com/user-attachments/assets/ac409f44-d982-4415-89d3-753446342439)
+
+### Deliverable 4
+![image](https://github.com/user-attachments/assets/d808b7c5-5106-4056-b8e3-cd6a289dc9d7)
+
+### Deliverable 5
+![image](https://github.com/user-attachments/assets/5b425d12-92c0-4eed-b031-c654d024ae54)
+
+
+
+
 
