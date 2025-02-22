@@ -13,6 +13,17 @@
 ![image](https://github.com/user-attachments/assets/3cfd9452-1a5a-47ed-ae77-2969926e30df)
 
 ### Deliverable 4
+![image](https://github.com/user-attachments/assets/aab91889-1ee7-4ee5-863f-b0fb8935fc30)
+
+### Deliverable 5
+![image](https://github.com/user-attachments/assets/7bb6ef81-c388-48d2-9685-9a67c29fd849)
+
+### Issue that stopped my progress
+![image](https://github.com/user-attachments/assets/0ee8feaa-446f-4393-8a7c-44a839f4fd6a)
+
+### Deliverable 6
+
+### Deliverable 7
 
 # Lab 5-2 - Lamp Stack Part 2
 ### Deliverable 1
