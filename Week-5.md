@@ -7,6 +7,7 @@
 ![image](https://github.com/user-attachments/assets/0d75780f-6d02-4ff1-b53d-89f24945a792)
 
 ### Deliverable 2
+![image](https://github.com/user-attachments/assets/e68851c2-45e0-4864-9424-721295117959)
 
 # Lab 5-2 - Lamp Stack Part 2
 ### Deliverable 1
