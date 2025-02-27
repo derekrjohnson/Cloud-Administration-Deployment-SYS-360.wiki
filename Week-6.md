@@ -12,3 +12,9 @@
 ### Deliverable 3 - Query with index
 ![image](https://github.com/user-attachments/assets/4c0e91d9-9ea1-4d84-a356-da5c77cf5bf9)
 
+### Deliverable 4
+![image](https://github.com/user-attachments/assets/5769b065-8d19-4698-a3b1-20085d097f33)
+I added each json file to my s3 bucket just like the instructions said. However, when I import it my table is empty. I have spent too much time trying to get this to work and must move on.
+
+### Deliverable 5 - Cloud trail logs
+
