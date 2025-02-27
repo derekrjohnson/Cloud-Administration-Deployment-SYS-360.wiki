@@ -5,3 +5,7 @@
 # Lab 6-2 - Getting Started with DynamoDB
 ### Deliverable 1
 ![image](https://github.com/user-attachments/assets/0967ce82-5e16-4845-800b-ea4244929263)
+
+### Deliverable 2
+![image](https://github.com/user-attachments/assets/fe3e7e86-329e-4057-bf41-e99f5b29bdc6)
+
