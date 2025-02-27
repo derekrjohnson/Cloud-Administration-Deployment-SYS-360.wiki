@@ -17,4 +17,4 @@
 I added each json file to my s3 bucket just like the instructions said. However, when I import it my table is empty. I have spent too much time trying to get this to work and must move on.
 
 ### Deliverable 5 - Cloud trail logs
-
+![image](https://github.com/user-attachments/assets/7b2a6417-188a-4cc6-9401-86bb632638a6)
