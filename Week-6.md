@@ -18,3 +18,7 @@ I added each json file to my s3 bucket just like the instructions said. However,
 
 ### Deliverable 5 - Cloud trail logs
 ![image](https://github.com/user-attachments/assets/7b2a6417-188a-4cc6-9401-86bb632638a6)
+
+# Assignment 6.1 - AWS Cloud Foundations
+![image](https://github.com/user-attachments/assets/92b31a6d-e5f1-4894-a92c-77e0c90cc7d9)
+
