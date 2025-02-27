@@ -9,3 +9,6 @@
 ### Deliverable 2
 ![image](https://github.com/user-attachments/assets/fe3e7e86-329e-4057-bf41-e99f5b29bdc6)
 
+### Deliverable 3 - Query with index
+![image](https://github.com/user-attachments/assets/4c0e91d9-9ea1-4d84-a356-da5c77cf5bf9)
+
