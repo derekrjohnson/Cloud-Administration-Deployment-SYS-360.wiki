@@ -1,3 +1,7 @@
 # Lab 6-1: Build a Database Server
 ### Deliverable 1
 ![image](https://github.com/user-attachments/assets/98f1f470-7d2f-4be6-be65-04a9fca51799)
+
+# Lab 6-2 - Getting Started with DynamoDB
+### Deliverable 1
+![image](https://github.com/user-attachments/assets/0967ce82-5e16-4845-800b-ea4244929263)
