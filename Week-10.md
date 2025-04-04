@@ -35,4 +35,7 @@
 ![{1E97533D-D4B5-4331-9F1B-6507B7B0D0E9}](https://github.com/user-attachments/assets/eef1052a-ff8d-4f92-94c1-eb7e6feb40f7)
 
 ### Ping from private instance
+![image](https://github.com/user-attachments/assets/1f21b6f5-d65a-4aea-962c-05521773f817)
+
 ### Ping from public instance
+![image](https://github.com/user-attachments/assets/3d8d59d3-dd40-4861-a2e7-65bc151e1417)
