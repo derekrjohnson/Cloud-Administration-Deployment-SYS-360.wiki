@@ -15,4 +15,10 @@
 ### Deliverable 5 - Running ec2
 ![{28674B62-2AD4-4F3E-80E0-5B1D35FE7AB8}](https://github.com/user-attachments/assets/e9d5433c-72d5-4c04-b773-3458d2686c06)
 
+### Deliverable 6 - Web page accessed via elastic ip
+![{938EC985-4407-4720-8471-514ED8849E35}](https://github.com/user-attachments/assets/4ec5b505-d819-4697-9cd7-7862128a8808)
+
+### Deliverable 7 - Web page accessed via DNS
+![{2BAA5B5E-97D2-4C4C-BB35-B869E5662B2E}](https://github.com/user-attachments/assets/ca3df362-b577-47a6-a89f-9cebf62b9f56)
+
 
