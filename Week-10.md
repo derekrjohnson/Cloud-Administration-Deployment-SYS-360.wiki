@@ -21,4 +21,18 @@
 ### Deliverable 7 - Web page accessed via DNS
 ![{2BAA5B5E-97D2-4C4C-BB35-B869E5662B2E}](https://github.com/user-attachments/assets/ca3df362-b577-47a6-a89f-9cebf62b9f56)
 
+# Lab 10-2 VPC From Scratch
 
+### New VPC Details
+![{72C96D58-F81F-49DE-A34F-55DD9693459A}](https://github.com/user-attachments/assets/c8dc5233-620d-4d39-8f94-bd7da8222cc3)
+
+### New subnet details
+![{BE8CCB32-7EE9-4761-9B5A-DFE034E838D5}](https://github.com/user-attachments/assets/38776ca9-9f11-44b8-ae89-ae0e7bf58d66)
+![{E4DF59A6-DD06-4A96-A9AB-17A17B12FEC4}](https://github.com/user-attachments/assets/83220507-f535-44bf-a165-b118aae2c165)
+
+### New routing table details
+![{7DD01588-8CF0-4D82-B089-530E00101D15}](https://github.com/user-attachments/assets/f7311260-45bb-4ae1-8baf-e7291006c5b5)
+![{1E97533D-D4B5-4331-9F1B-6507B7B0D0E9}](https://github.com/user-attachments/assets/eef1052a-ff8d-4f92-94c1-eb7e6feb40f7)
+
+### Ping from private instance
+### Ping from public instance
