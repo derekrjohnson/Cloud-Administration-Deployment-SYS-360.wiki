@@ -12,4 +12,7 @@
 ### Deliverable 4 - Route tables
 ![image](https://github.com/user-attachments/assets/8bb6f800-03bc-4f51-9847-29d835745b30)
 
-### 
+### Deliverable 5 - Running ec2
+![{28674B62-2AD4-4F3E-80E0-5B1D35FE7AB8}](https://github.com/user-attachments/assets/e9d5433c-72d5-4c04-b773-3458d2686c06)
+
+
