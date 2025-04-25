@@ -1,3 +1,13 @@
+# Lab 11-1 AWS NAT Gateways Instance
+### Screenshot 1
+![image](https://github.com/user-attachments/assets/ed12be20-540b-43da-9cab-c4cf7f4e2fa3)
+
+### Screenshot 2
+![image](https://github.com/user-attachments/assets/bad9a97f-ac0e-4905-b8cb-190a62a9d3ba)
+
+### Screenshot 3
+![image](https://github.com/user-attachments/assets/2bea03c8-d210-4c9a-adb4-8a78ef6cf998)
+
 # Lab 11-2 AWS VPC NACLs
 ### Web server access on port 80 and 8080
 
