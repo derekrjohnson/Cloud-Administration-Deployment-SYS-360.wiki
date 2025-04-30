@@ -187,3 +187,6 @@ def lambda_handler(event, context):
 4. Reports the compliance status back to AWS Config with appropriate 
    annotations
 
+### CloudWatch logs showing port removal
+![image](https://github.com/user-attachments/assets/1a14c628-fca3-40e4-bade-fca519e9617d)
+
